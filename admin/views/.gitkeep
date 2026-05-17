@@ -1,0 +1,9 @@
+<?php
+/**
+ * Remaining 8 role dashboards — each scoped to their permissions.
+ * Principal, Director, Asst Librarian, Faculty, Community, Guest, Accountant, Digital Manager
+ *
+ * @package SPST_Library
+ */
+if ( ! defined( 'ABSPATH' ) ) { exit; }
+/* This file is included via admin/class-admin.php page renderers for each role. */
